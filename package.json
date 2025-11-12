@@ -1,0 +1,22 @@
+{
+  "name": "kolam-ephemeral-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Kolam Ephemeral project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongodb": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "keywords": ["api", "mongodb", "express"],
+  "author": "",
+  "license": "ISC"
+}
